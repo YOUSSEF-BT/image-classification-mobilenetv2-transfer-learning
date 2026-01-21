@@ -23,8 +23,8 @@ Classer automatiquement des images du quotidien en réutilisant un modèle pré-
   - Phase 2 : Fine-tuning (débloquer les 30 dernières couches, LR≈1e-5)
 
 ## ✅ Résultats
-- Validation Accuracy : **(à remplir)**
-- Test Accuracy : **(à remplir)**
+- Validation Accuracy : **99.85%**
+- Test Accuracy : **99.28%**
 
 ## ▶️ Exécution (Google Colab)
 1. Ouvrir le notebook `.ipynb` sur Colab
